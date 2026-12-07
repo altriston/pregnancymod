@@ -1,0 +1,16 @@
+{
+  "entity.pregnancymod.child": "Ребёнок",
+  "screen.pregnancymod.child": "Ребёнок",
+  "screen.pregnancymod.name": "Имя",
+  "screen.pregnancymod.name_hint": "Имя",
+  "screen.pregnancymod.follow": "Следовать за мной",
+  "screen.pregnancymod.stay": "Стоять на месте",
+  "message.pregnancymod.impregnate.self": "Нельзя оплодотворить самого себя.",
+  "message.pregnancymod.impregnate.too_far": "Цель должна стоять в пределах 1 блока от вас.",
+  "message.pregnancymod.impregnate.no_diamond_block": "Вы должны держать в руке алмазный блок.",
+  "message.pregnancymod.impregnate.already": "%s уже беременна.",
+  "message.pregnancymod.impregnate.success": "%s теперь беременна.",
+  "message.pregnancymod.pregnant": "Вы беременны! Роды через %s игровых дней.",
+  "message.pregnancymod.due": "Срок прошёл. Поспите в кровати, чтобы родить.",
+  "message.pregnancymod.born": "Родился ребёнок!"
+}

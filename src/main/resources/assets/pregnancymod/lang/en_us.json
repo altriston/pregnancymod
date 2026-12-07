@@ -1,0 +1,16 @@
+{
+  "entity.pregnancymod.child": "Child",
+  "screen.pregnancymod.child": "Child",
+  "screen.pregnancymod.name": "Name",
+  "screen.pregnancymod.name_hint": "Name",
+  "screen.pregnancymod.follow": "Follow me",
+  "screen.pregnancymod.stay": "Stay here",
+  "message.pregnancymod.impregnate.self": "You cannot impregnate yourself.",
+  "message.pregnancymod.impregnate.too_far": "The target must be within 1 block of you.",
+  "message.pregnancymod.impregnate.no_diamond_block": "You must hold a diamond block in your hand.",
+  "message.pregnancymod.impregnate.already": "%s is already pregnant.",
+  "message.pregnancymod.impregnate.success": "%s is now pregnant.",
+  "message.pregnancymod.pregnant": "You are pregnant! The baby is due in %s in-game days.",
+  "message.pregnancymod.due": "Your term is over. Sleep in a bed to give birth.",
+  "message.pregnancymod.born": "A child was born!"
+}
