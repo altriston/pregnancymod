@@ -1,6 +1,7 @@
 package com.pregnancymod;
 
 import com.pregnancymod.entity.ChildEntity;
+import com.pregnancymod.network.ChildSongPayload;
 import com.pregnancymod.network.UpdateChildPayload;
 
 import net.neoforged.bus.api.SubscribeEvent;
@@ -20,5 +21,6 @@ public class ModEvents {
     public static void onRegisterPayloads(RegisterPayloadHandlersEvent event) {
         PayloadRegistrar registrar = event.registrar("1");
         registrar.playToServer(UpdateChildPayload.TYPE, UpdateChildPayload.STREAM_CODEC, UpdateChildPayload::handle);
+        registrar.playToServer(ChildSongPayload.TYPE, ChildSongPayload.STREAM_CODEC, ChildSongPayload::handle);
     }
 }

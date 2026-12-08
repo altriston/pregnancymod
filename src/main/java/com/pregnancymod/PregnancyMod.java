@@ -15,5 +15,6 @@ public class PregnancyMod {
     public PregnancyMod(IEventBus modEventBus) {
         ModRegistry.ENTITIES.register(modEventBus);
         ModRegistry.ATTACHMENTS.register(modEventBus);
+        ModSounds.SOUNDS.register(modEventBus);
     }
 }

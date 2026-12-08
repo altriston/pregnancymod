@@ -12,5 +12,8 @@
   "message.pregnancymod.impregnate.success": "%s теперь беременна.",
   "message.pregnancymod.pregnant": "Вы беременны! Роды через %s игровых дней.",
   "message.pregnancymod.due": "Срок прошёл. Поспите в кровати, чтобы родить.",
-  "message.pregnancymod.born": "Родился ребёнок!"
+  "message.pregnancymod.born": "Родился ребёнок!",
+  "screen.pregnancymod.sing": "Спеть песню",
+  "screen.pregnancymod.sing_stop": "Замолчать",
+  "subtitles.pregnancymod.child.song": "Ребёнок поёт"
 }

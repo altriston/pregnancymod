@@ -24,6 +24,9 @@ public class ChildEntity extends PathfinderMob {
     private static final EntityDataAccessor<Boolean> DATA_FOLLOWING =
             SynchedEntityData.defineId(ChildEntity.class, EntityDataSerializers.BOOLEAN);
 
+    private static final EntityDataAccessor<Boolean> DATA_SINGING =
+            SynchedEntityData.defineId(ChildEntity.class, EntityDataSerializers.BOOLEAN);
+
     private UUID followTarget;
 
     public ChildEntity(EntityType<? extends ChildEntity> type, Level level) {
@@ -49,6 +52,23 @@ public class ChildEntity extends PathfinderMob {
     protected void defineSynchedData(SynchedEntityData.Builder builder) {
         super.defineSynchedData(builder);
         builder.define(DATA_FOLLOWING, false);
+        builder.define(DATA_SINGING, false);
+    }
+
+    public boolean isSinging() {
+        return this.entityData.get(DATA_SINGING);
+    }
+
+    public void setSinging(boolean singing) {
+        this.entityData.set(DATA_SINGING, singing);
+    }
+
+    @Override
+    public void onSyncedDataUpdated(EntityDataAccessor<?> key) {
+        super.onSyncedDataUpdated(key);
+        if (DATA_SINGING.equals(key) && this.level().isClientSide && this.isSinging()) {
+            ChildClient.startSong(this);
+        }
     }
 
     public boolean isFollowing() {

@@ -12,5 +12,8 @@
   "message.pregnancymod.impregnate.success": "%s is now pregnant.",
   "message.pregnancymod.pregnant": "You are pregnant! The baby is due in %s in-game days.",
   "message.pregnancymod.due": "Your term is over. Sleep in a bed to give birth.",
-  "message.pregnancymod.born": "A child was born!"
+  "message.pregnancymod.born": "A child was born!",
+  "screen.pregnancymod.sing": "Sing a song",
+  "screen.pregnancymod.sing_stop": "Be quiet",
+  "subtitles.pregnancymod.child.song": "Child sings"
 }

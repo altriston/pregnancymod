@@ -1,0 +1,11 @@
+{
+  "child.song": {
+    "subtitle": "subtitles.pregnancymod.child.song",
+    "sounds": [
+      {
+        "name": "pregnancymod:song",
+        "stream": true
+      }
+    ]
+  }
+}
